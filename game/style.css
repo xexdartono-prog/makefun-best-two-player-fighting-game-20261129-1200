@@ -1,0 +1,67 @@
+/* Tidal Clash page frame: dark dusk backdrop, centred arena, control strip. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(120% 90% at 50% 0%, #3a2560 0%, #1a1233 55%, #0d0820 100%);
+  color: #f4efff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.wrap {
+  width: min(1120px, 96vw);
+  padding: 14px 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.topbar {
+  text-align: center;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 4px;
+  color: #ffd23f;
+  text-shadow: 0 2px 0 #9c3418, 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.topbar p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  color: #cfc6f5;
+}
+
+canvas#game {
+  width: 100%;
+  height: auto;
+  border: 3px solid #ffd23f;
+  border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  background: #241b4d;
+  cursor: pointer;
+}
+
+.controls {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d9d2ff;
+}
+
+.controls p {
+  margin: 2px 0;
+}
+
+.controls strong {
+  color: #ffd23f;
+}
